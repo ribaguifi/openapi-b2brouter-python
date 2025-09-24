@@ -1,0 +1,39 @@
+# ClientRoutingCodes
+
+Routing codes
+
+## Properties
+
+Name | Type | Description | Notes
+------------ | ------------- | ------------- | -------------
+**cin1_scheme** | **str** |  | [optional] 
+**cin1_value** | **str** |  | [optional] 
+**cin2_scheme** | **str** |  | [optional] 
+**cin2_value** | **str** |  | [optional] 
+**cin3_scheme** | **str** |  | [optional] 
+**cin3_value** | **str** |  | [optional] 
+**cin4_scheme** | **str** |  | [optional] 
+**cin4_value** | **str** |  | [optional] 
+**cin5_scheme** | **str** |  | [optional] 
+**cin5_value** | **str** |  | [optional] 
+
+## Example
+
+```python
+from openapi_client.models.client_routing_codes import ClientRoutingCodes
+
+# TODO update the JSON string below
+json = "{}"
+# create an instance of ClientRoutingCodes from a JSON string
+client_routing_codes_instance = ClientRoutingCodes.from_json(json)
+# print the JSON string representation of the object
+print(ClientRoutingCodes.to_json())
+
+# convert the object into a dict
+client_routing_codes_dict = client_routing_codes_instance.to_dict()
+# create an instance of ClientRoutingCodes from a dict
+client_routing_codes_from_dict = ClientRoutingCodes.from_dict(client_routing_codes_dict)
+```
+[[Back to Model list]](../README.md#documentation-for-models) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to README]](../README.md)
+
+
